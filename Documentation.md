@@ -2,7 +2,7 @@
 ```c
 bool bno055_init(bno055_t* imu)
 ```
-## Usage:
+## Usage
 To use the function, you need to initialize the I2C you want to use and also crate an instance of the `bno055_t` structure where you 
 provide a pointer to the used I2C.
 ```c
