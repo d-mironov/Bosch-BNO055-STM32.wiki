@@ -82,7 +82,6 @@ Euler angles in:
 
 ## Usage
 ```c
-```c
 I2C_HandleTypeDef hi2c1;
 error_bno err;
 
